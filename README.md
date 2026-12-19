@@ -1,66 +1,186 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+# 📚 BacaBuku
 
-## About Laravel
+### Your Digital Reading Space
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A web-based reading platform to discover books, explore chapters, and enjoy a better digital reading experience.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<br />
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Website-16a34a?style=for-the-badge)](https://stevenlibrary.site.je/)
+[![Laravel](https://img.shields.io/badge/Laravel-Framework-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com/)
+[![PHP](https://img.shields.io/badge/PHP-Language-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 
-## Learning Laravel
+</div>
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 🌐 Live Demo
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Experience BacaBuku directly through the deployed website:
 
-## Laravel Sponsors
+**[https://stevenlibrary.site.je/](https://stevenlibrary.site.je/)**
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## 📖 About The Project
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+**BacaBuku** is a web-based digital reading platform developed to provide users with a convenient way to explore and read books online.
 
-## Contributing
+The application provides book browsing, chapter-based reading, bookmarking, and reading history features. It also includes an administrative dashboard for managing the platform's content.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+This project was developed as a personal project to explore web application development using Laravel and its ecosystem.
 
-## Code of Conduct
+## ✨ Features
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 👤 User Features
 
-## Security Vulnerabilities
+- **User Authentication** — Register, login, and manage user accounts.
+- **Book Catalog** — Browse the available book collection.
+- **Book Details** — View book information and available content.
+- **Chapter Reading** — Read books through individual chapters.
+- **PDF Reading** — Access supported books in PDF format.
+- **Bookmarks** — Save books for easier access.
+- **Reading History** — Keep track of reading activity.
+- **User Profile** — Manage personal account information.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 🛠️ Admin Features
 
-## License
+- **Admin Dashboard** — Access the content management dashboard.
+- **Book Management** — Create, view, update, and manage books.
+- **Chapter Management** — Organize and manage book chapters.
+- **Genre Management** — Manage book categories and genres.
+- **Page Management** — Manage reading page content.
+- **User Role Management** — Separate administrative access from regular users.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 🧰 Tech Stack
+
+| Technology   | Purpose                       |
+| ------------ | ----------------------------- |
+| PHP          | Backend programming language  |
+| Laravel      | Backend framework             |
+| Blade        | Server-side templating        |
+| JavaScript   | Frontend interactions         |
+| Tailwind CSS | UI styling                    |
+| MySQL        | Database                      |
+| Vite         | Frontend build tool           |
+| Composer     | PHP dependency management     |
+| NPM          | JavaScript package management |
+
+## 📂 Project Structure
+
+```text
+baca-buku/
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   └── Middleware/
+│   ├── Models/
+│   └── Providers/
+├── bootstrap/
+├── config/
+├── database/
+│   ├── factories/
+│   ├── migrations/
+│   └── seeders/
+├── public/
+├── resources/
+│   ├── css/
+│   ├── js/
+│   └── views/
+├── routes/
+├── storage/
+├── tests/
+├── artisan
+├── composer.json
+├── package.json
+└── vite.config.js
+```
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run BacaBuku locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/stevenkl666/BacaBuku.git
+cd BacaBuku
+```
+
+### 2. Install PHP dependencies
+
+```bash
+composer install
+```
+
+### 3. Install JavaScript dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment
+
+```bash
+cp .env.example .env
+```
+
+Configure your database credentials inside the `.env` file.
+
+### 5. Generate application key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Run database migrations
+
+```bash
+php artisan migrate --seed
+```
+
+### 7. Build frontend assets
+
+```bash
+npm run build
+```
+
+### 8. Start the development server
+
+```bash
+php artisan serve
+```
+
+Open the application at:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 🔐 Environment Configuration
+
+Make sure your `.env` file is configured with the appropriate application and database settings.
+
+**Important:** Never commit your `.env` file or expose sensitive credentials in the repository.
+
+## 👨‍💻 Author
+
+**Steven**
+
+Software Engineering Student | Backend Developer
+
+- GitHub: [@stevenkl666](https://github.com/stevenkl666)
+- Website: [BacaBuku](https://stevenlibrary.site.je/)
+
+---
+
+<div align="center">
+
+**Built with ❤️ using Laravel**
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
